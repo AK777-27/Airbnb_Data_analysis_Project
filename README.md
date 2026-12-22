@@ -1,4 +1,4 @@
-# New York City Airbnb Listing Analysis
+# Airbnb Host Performance And Listing Analysis 
 
 An end-to-end data analytics project exploring the New York City Airbnb listing market. The project uses **Python** for data cleaning and exploratory data analysis, **MySQL** for SQL-based business analysis, and **Power BI** to build an interactive four-page dashboard.
 
