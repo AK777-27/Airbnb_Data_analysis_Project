@@ -168,43 +168,6 @@ The following findings are calculated from the cleaned CSV included with the pro
 - Python-to-MySQL data loading with SQLAlchemy
 - Power BI KPI development, visual analytics, and interactive dashboard design
 - Translating analytical results into business observations and recommendations
-
----
-
-## How to Run the Project
-
-### Python
-
-1. Clone or download this repository.
-2. Install the required packages:
-
-   ```bash
-   pip install pandas numpy matplotlib seaborn sqlalchemy pymysql jupyter
-   ```
-
-3. Open the notebook in Jupyter:
-
-   ```bash
-   jupyter notebook
-   ```
-
-4. Run `Python/airbnd.ipynb` from top to bottom. Keep the raw CSV in the location expected by the notebook, or update the file path in the data-loading cell.
-
-### MySQL
-
-1. Start your MySQL server and create the database:
-
-   ```sql
-   CREATE DATABASE airbnb_database;
-   ```
-
-2. Run the Python notebook's SQLAlchemy connection and data-loading steps. Enter your own MySQL password when prompted; do not commit credentials to GitHub.
-3. Open `SQL/aiorbnb_sql.sql` in MySQL Workbench or another MySQL client and execute the queries.
-
-### Power BI
-
-Open `Power Bi/airbnb.pbix` using Power BI Desktop. When opening the report on another computer, update the data source path if Power BI asks you to locate the cleaned CSV.
-
 ---
 
 ## Repository Structure
@@ -249,5 +212,5 @@ Airbnb-NYC-Listing-Analysis/
 
 This project brings together Python, MySQL, and Power BI to examine the NYC Airbnb listing market from multiple perspectives. The workflow moves from raw data inspection and cleaning to SQL analysis and a four-page interactive dashboard. The resulting analysis supports structured comparisons of neighbourhoods, property types, prices, availability, host portfolios, and guest engagement.
 
-**Tools:** Python | MySQL | Power BI  
-**Project:** NYC Airbnb Listing Analysis
+**Author:** Abhai Krishna
+**Project:** Airbnb Listing Analysis
